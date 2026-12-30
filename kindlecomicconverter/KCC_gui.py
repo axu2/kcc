@@ -1613,7 +1613,7 @@ class KCCGUI(QObject, KCC_ui.Ui_mainWindow):
         elif Version(qVersion()) >= Version('6.12.0'):
             settings_key += '-qt6.12'
         self.settings = QSettings('ciromattia', settings_key)
-        self.language = str(self.settings.value('language', i18n.DEFAULT_LANGUAGE))
+        self.language = 'en'
         self.language = i18n.apply_language(self.language)
         self.setupUi(MW)
         self.editor = KCCGUI_MetaEditor()
